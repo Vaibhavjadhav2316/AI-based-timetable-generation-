@@ -1,0 +1,60 @@
+{
+  "institute_timings": {
+    "start": "09:00",
+    "end": "17:00"
+  },
+  "saturday_timings": {
+    "start": "09:00", 
+    "end": "13:00",
+    "enabled": true
+  },
+  "lecture_duration": 50,
+  "break_between_lectures": 10,
+  "laboratory_duration": 120,
+  "break_between_laboratory": 15,
+  "breaks": [
+    {
+      "start": "10:30",
+      "end": "10:45"
+    },
+    {
+      "start": "12:15",
+      "end": "13:15"
+    }
+  ],
+  "subjects": [
+    {
+      "name": "Mathematics",
+      "professor": "Prof. Smith",
+      "hours_per_week": 4
+    },
+    {
+      "name": "Physics", 
+      "professor": "Prof. Johnson",
+      "hours_per_week": 3
+    },
+    {
+      "name": "Chemistry",
+      "professor": "Prof. Brown",
+      "hours_per_week": 3
+    }
+  ],
+  "classrooms": [
+    {
+      "name": "Room 101",
+      "capacity": 40
+    },
+    {
+      "name": "Room 102", 
+      "capacity": 35
+    }
+  ],
+  "divisions": [
+    {
+      "strength": 35
+    },
+    {
+      "strength": 32
+    }
+  ]
+}
